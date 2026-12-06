@@ -148,3 +148,11 @@ iteration, v2 clean). A later v3 could only add polish, not fix a defect.
 
 Force Last applies: the last submission before the deadline is the final entry.
 Do not resubmit a weaker version over a good one.
+
+## Submission
+
+- Submission: 01a248c1-43a9-74e3-b5df-46aa2c3db523
+- Commit: df13f7991c9ff986f7abd2595c536c6faa284760
+- Repo: https://github.com/lukmannurh/news-image-20261205
+- Claim code: AF-EY1H5-J6JZ5-890T7-Y2C8T
+- Submitted: 2026-12-06T00:29:33.025Z (parent pipeline)
